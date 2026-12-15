@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@luiskr/core": "*",
-    "firebase": "^13.0.0"
+    "firebase": "^13.5.1"
   },
   "devDependencies": {
     "jest": "^30.5.2",
